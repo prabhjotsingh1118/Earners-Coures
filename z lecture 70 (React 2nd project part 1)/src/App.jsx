@@ -3,7 +3,7 @@ import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import { Route, Routes, UNSAFE_hydrationRouteProperties } from 'react-router-dom'
 import NotFound from './pages/NotFound'
-import { House } from "lucide-react";
+import HomePage from './pages/HomePage'
 
 function App() {
 
@@ -14,14 +14,14 @@ function App() {
 
       <div className='flex-1'>
         <Routes>
-          <Route path='/' element={<h1>Home </h1>} />
+          <Route path='/' element={<HomePage />} />
           <Route path='*' element={<NotFound />} />
         </Routes>
       </div>
 
       <Footer />
 
-    </div>
+    </div>  
   )
 }
 
